@@ -1,0 +1,8 @@
+{
+  "name": "stream-notebook",
+  "version": "1.0.0",
+  "private": true,
+  "engines": {"node": ">=22"},
+  "scripts": {"dev":"next dev","build":"next build","start":"next start","test":"node --test"},
+  "dependencies": {"next":"16.5.1","react":"19.2.7","react-dom":"19.2.7"}
+}
